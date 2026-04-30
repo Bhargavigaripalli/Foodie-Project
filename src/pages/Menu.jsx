@@ -49,7 +49,7 @@ const Menu = () => {
         </h1>
 
         <div className="text-white">
-          🛒 {count} items | ₹{total}
+            {count} items | ₹{total}
         </div>
       </div>
 
